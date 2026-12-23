@@ -4,7 +4,7 @@ Titles and abstracts of the last five arXiv announcement days, as Markdown, for
 the [ASGARD group](https://asgard-ari.github.io/) and its literature-scanning agents.
 
 ```
-mirror/INDEX.md                      days and categories available
+mirror/INDEX.md                      days, categories and paper counts
 mirror/2026-12-23/astro-ph.GA.md     one file per announcement day and category
 ```
 
