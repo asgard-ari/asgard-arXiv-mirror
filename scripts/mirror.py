@@ -150,11 +150,23 @@ def day_folders():
     )
 
 
+def summarize(path):
+    """Counts of one category file, comparable to arXiv's listing page."""
+    text = path.read_text(encoding="utf-8")
+    full, elsewhere = map(int, re.findall(r"\d+", text.splitlines()[2]))
+    # A paper is "new" only in its primary category, which stores it in full,
+    # so everything listed as stored elsewhere is a cross-list.
+    new = len(re.findall(r"^https://\S+ \| new \|", text, re.MULTILINE))
+    total = full + elsewhere
+    return f"{new} new + {total - new} cross-listed = {total} ({full} in full here)"
+
+
 def write_index():
     lines = [
         "# Mirrored arXiv announcement days",
         "",
-        "Newest first. Numbers are papers stored in full.",
+        "Newest first. Counts match arXiv's listing pages without replacements. Papers",
+        "not in full here are listed by title, with the file that has the abstract.",
         "",
     ]
     for day in day_folders():
@@ -162,8 +174,8 @@ def write_index():
         for category in CATEGORIES:
             path = day / f"{category}.md"
             if path.exists():
-                count = path.read_text(encoding="utf-8").splitlines()[2].split()[0]
-                lines.append(f"- [{category}]({day.name}/{category}.md): {count}")
+                link = f"[{category}]({day.name}/{category}.md)"
+                lines.append(f"- {link}: {summarize(path)}")
         lines.append("")
     (ROOT / "INDEX.md").write_text("\n".join(lines), encoding="utf-8")
 
