@@ -1,0 +1,41 @@
+name: Mirror arXiv
+
+# arXiv rebuilds its feeds between about 04:00 and 06:15 UTC, Monday to Friday.
+# The second run catches late updates, outages and delayed or dropped cron runs;
+# if nothing changed it commits nothing. After an arXiv holiday the feeds are
+# empty and neither run commits anything.
+on:
+  schedule:
+    - cron: "37 6 * * 1-5"
+    - cron: "37 9 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Update mirror
+        run: python3 scripts/mirror.py
+
+      - name: Commit changes
+        run: |
+          # The folder does not exist yet if the very first run hits a holiday.
+          [ -d mirror ] || exit 0
+          git add --all mirror
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update arXiv mirror"
+          git push
