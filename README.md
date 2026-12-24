@@ -31,7 +31,7 @@ Suggested wording for the task prompt:
 ## How it works
 
 `.github/workflows/mirror.yml` runs `scripts/mirror.py` Monday to Friday at 06:37
-and 09:37 UTC. Folder dates are the announcement dates in arXiv's own feeds. arXiv
+and 09:37 Berlin time (CET/CEST). Folder dates are the announcement dates in arXiv's own feeds. arXiv
 serves empty feeds after its holidays, so on those days nothing is written and no
 older day is dropped. Categories, retention and announcement types are constants
 at the top of the script.
