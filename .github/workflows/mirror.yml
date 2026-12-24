@@ -1,13 +1,16 @@
 name: Mirror arXiv
 
 # arXiv rebuilds its feeds between about 04:00 and 06:15 UTC, Monday to Friday.
-# The second run catches late updates, outages and delayed or dropped cron runs;
-# if nothing changed it commits nothing. After an arXiv holiday the feeds are
-# empty and neither run commits anything.
+# The first run may come too early: it then commits nothing, or fails if the feeds
+# are from different days. The second run catches that, as well as outages and
+# delayed or dropped cron runs; if nothing changed it commits nothing. After an
+# arXiv holiday the feeds are empty and neither run commits anything.
+# Times are Berlin local time, summer and winter. Minute 37 avoids the start of
+# the hour, when GitHub is most likely to delay or drop scheduled runs.
 on:
   schedule:
-    - cron: "37 6 * * 1-5"
-    - cron: "37 9 * * 1-5"
+    - cron: "37 6,9 * * 1-5"
+      timezone: "Europe/Berlin"
   workflow_dispatch:
 
 permissions:
