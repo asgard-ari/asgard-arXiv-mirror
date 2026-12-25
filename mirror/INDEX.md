@@ -3,6 +3,18 @@
 Newest first. Counts match arXiv's listing pages without replacements. Papers
 not in full here are listed by title, with the file that has the abstract.
 
+## 2026-12-25
+
+- [astro-ph.GA](2026-12-25/astro-ph.GA.md): 15 new + 8 cross-listed = 23 (16 in full here)
+- [astro-ph.CO](2026-12-25/astro-ph.CO.md): 9 new + 7 cross-listed = 16 (14 in full here)
+- [astro-ph.HE](2026-12-25/astro-ph.HE.md): 7 new + 10 cross-listed = 17 (12 in full here)
+- [astro-ph.IM](2026-12-25/astro-ph.IM.md): 4 new + 6 cross-listed = 10 (8 in full here)
+- [astro-ph.SR](2026-12-25/astro-ph.SR.md): 12 new + 2 cross-listed = 14 (12 in full here)
+- [physics.flu-dyn](2026-12-25/physics.flu-dyn.md): 10 new + 2 cross-listed = 12 (12 in full here)
+- [physics.plasm-ph](2026-12-25/physics.plasm-ph.md): 2 new + 0 cross-listed = 2 (2 in full here)
+- [physics.comp-ph](2026-12-25/physics.comp-ph.md): 3 new + 8 cross-listed = 11 (9 in full here)
+- [math.NA](2026-12-25/math.NA.md): 21 new + 7 cross-listed = 28 (26 in full here)
+
 ## 2026-12-24
 
 - [astro-ph.GA](2026-12-24/astro-ph.GA.md): 18 new + 13 cross-listed = 31 (19 in full here)

@@ -1,0 +1,19 @@
+# physics.plasm-ph, announced 2026-12-25
+
+2 papers in full, 0 cross-lists stored in other files.
+
+## Sub-Grid Integration of Narrow Edge Current Profiles for Free-Boundary Tokamak Equilibrium Calculations
+
+https://arxiv.org/abs/2612.39968 | new | physics.plasm-ph
+
+Authors: Cosmas Hei{\ss}, Francesco Carpanese, Antoine Merle
+
+Abstract: Narrow current profile features in the plasma edge associated with H-mode pedestals pose a challenge for free-boundary tokamak equilibrium solvers operating on Cartesian grids. Barycentric evaluation of the toroidal current density or simple quadrature rules can lead to convergence problems and a dependence of the predicted dynamic plasma response on grid alignment. Traditionally, these cases require finer grids or adaptive refinement, often at the cost of computational speed. Exploiting the spatial smoothness of the poloidal flux, we present a sub-grid profile integration method to accurately account for sharp features in plasma profiles. We show that while cell-wise integration of the toroidal current density significantly improves solver performance and handling of non-zero edge currents, the resulting dynamic plasma response can remain sensitive to the position of the plasma relative to the computational grid. To address this, we additionally introduce a cloud-in-cell formulation that preserves the first-order spatial moments of the current distribution. Both methods are implemented in the MEQ equilibrium code suite. We demonstrate reduced grid sensitivity of vertical instability growth rate predictions for a synthetic TCV plasma and illustrate the impact of localized edge currents on the plasma boundary in ITER-like equilibria.
+
+## One quantum contact law unifies lattice and plasma fusion
+
+https://arxiv.org/abs/2612.40280 | new | physics.plasm-ph, cond-mat.mtrl-sci, nucl-th
+
+Authors: M. C. Levy
+
+Abstract: Nuclear fusion rates in cold bound matter - pycnonuclear stellar crystals, diatomic molecules and muonic ions - and thermonuclear reactivities in hot plasmas have long been formulated in separate variables, leaving sub-kiloelectronvolt reaction plateaus and unloading bursts in driven metal lattices without an agreed standard quantum-mechanical baseline. Here we show that equating the $s$-wave quantum scattering cross section to the low-energy Gamow form cancels the $1/E$ de Broglie flux factor identically, isolating an invariant dimensionless short-range nuclear contact strength $P_S(0) = 2\mu S(0)/(\pi\hbar^2)$ ($0.168$ for $d+d$) and leaving only attempt frequency $\nu_{\mathrm{att}}$ and barrier action $\tau$ to vary: $\Lambda = \nu_{\mathrm{att}} P_S(0) \mathrm{e}^{-\tau}$. This exact partial-wave law collapses 168 orders of magnitude of barrier-suppressed rates onto one parameter-free curve, matches the exact constant-$S(0)$ Maxwellian integral within 0.14% up to 10 keV, unifies five canonical fusion fuels (1-1,000 keV) via Wigner-Eisenbud $R$-matrix unitarity, and bounds fractional-Laplacian tunnelling to $|\mu_L - 2| \le 0.02$. We show that this unified law quantitatively bounds recent metal-deuteride observations within standard quantum mechanics and resolves Schwinger's famous lattice-fusion paradox.
