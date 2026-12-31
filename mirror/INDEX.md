@@ -3,6 +3,18 @@
 Newest first. Counts match arXiv's listing pages without replacements. Papers
 not in full here are listed by title, with the file that has the abstract.
 
+## 2026-12-31
+
+- [astro-ph.GA](2026-12-31/astro-ph.GA.md): 12 new + 15 cross-listed = 27 (16 in full here)
+- [astro-ph.CO](2026-12-31/astro-ph.CO.md): 10 new + 10 cross-listed = 20 (17 in full here)
+- [astro-ph.HE](2026-12-31/astro-ph.HE.md): 21 new + 11 cross-listed = 32 (26 in full here)
+- [astro-ph.IM](2026-12-31/astro-ph.IM.md): 5 new + 15 cross-listed = 20 (11 in full here)
+- [astro-ph.SR](2026-12-31/astro-ph.SR.md): 12 new + 5 cross-listed = 17 (14 in full here)
+- [physics.flu-dyn](2026-12-31/physics.flu-dyn.md): 15 new + 3 cross-listed = 18 (18 in full here)
+- [physics.plasm-ph](2026-12-31/physics.plasm-ph.md): 9 new + 1 cross-listed = 10 (10 in full here)
+- [physics.comp-ph](2026-12-31/physics.comp-ph.md): 3 new + 14 cross-listed = 17 (15 in full here)
+- [math.NA](2026-12-31/math.NA.md): 27 new + 5 cross-listed = 32 (32 in full here)
+
 ## 2026-12-30
 
 - [astro-ph.GA](2026-12-30/astro-ph.GA.md): 9 new + 4 cross-listed = 13 (9 in full here)
@@ -50,15 +62,3 @@ not in full here are listed by title, with the file that has the abstract.
 - [physics.plasm-ph](2026-12-24/physics.plasm-ph.md): 3 new + 1 cross-listed = 4 (3 in full here)
 - [physics.comp-ph](2026-12-24/physics.comp-ph.md): 9 new + 10 cross-listed = 19 (18 in full here)
 - [math.NA](2026-12-24/math.NA.md): 31 new + 5 cross-listed = 36 (35 in full here)
-
-## 2026-12-23
-
-- [astro-ph.GA](2026-12-23/astro-ph.GA.md): 28 new + 16 cross-listed = 44 (32 in full here)
-- [astro-ph.CO](2026-12-23/astro-ph.CO.md): 18 new + 15 cross-listed = 33 (27 in full here)
-- [astro-ph.HE](2026-12-23/astro-ph.HE.md): 21 new + 18 cross-listed = 39 (27 in full here)
-- [astro-ph.IM](2026-12-23/astro-ph.IM.md): 6 new + 15 cross-listed = 21 (16 in full here)
-- [astro-ph.SR](2026-12-23/astro-ph.SR.md): 15 new + 17 cross-listed = 32 (23 in full here)
-- [physics.flu-dyn](2026-12-23/physics.flu-dyn.md): 17 new + 5 cross-listed = 22 (22 in full here)
-- [physics.plasm-ph](2026-12-23/physics.plasm-ph.md): 6 new + 5 cross-listed = 11 (7 in full here)
-- [physics.comp-ph](2026-12-23/physics.comp-ph.md): 6 new + 18 cross-listed = 24 (20 in full here)
-- [math.NA](2026-12-23/math.NA.md): 18 new + 12 cross-listed = 30 (27 in full here)
